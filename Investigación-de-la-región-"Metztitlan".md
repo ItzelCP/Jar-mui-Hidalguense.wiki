@@ -8,14 +8,18 @@ FONART es un fideicomiso público del Gobierno Federal, sectorizado en la Secret
 
 **METZTITLÁN**
 El municipio de Metztitlán deriva su nombre de las raíces nahoas, 'metztli', -luna- y 'tlan' -lugar-, que significa lugar de luna.
+![Metztitlan](https://github.com/ItzelCP/Jar-mui-Hidalguense/blob/master/Imagenes%20de%20la%20investigacion%20de%20Metztitlan/Metztitlan.png)
 
 **LOCALIZACIÓN**
 El acceso al Municipio de Metztitlán, es por la carretera federal número 105, desviándose en el kilómetro 60 y en el Puente de Venados, a 84 kilómetros de la ciudad de Pachuca. Se ubica geográficamente entre los paralelos 20° 36´ de latitud norte y 98° 46´ longitud oeste, a una altitud de 1,320 metros sobre el nivel del mar.
 Colinda al norte con los municipios de Molango, Eloxochitlán y Xochicoatlán; al sur con Actopan y Atotonilco.
 
+![Localizacion](https://github.com/ItzelCP/Jar-mui-Hidalguense/blob/master/Imagenes%20de%20la%20investigacion%20de%20Metztitlan/Localizacion.jpg)
+
 **ARTESANÍAS**
 En el Municipio se cuenta con una gran variedad de artesanos los cuales elaboran sombreros, canastas, costureros, floreros de vara, telas bordadas, tejido de punto, utensilios de cocina, ollas, cántaros jarros, cazuelas y diversos objetos de cerámica.
 También se encuentran muebles de madera y los tejidos en punto de cruz como mantillas, cojines y quexquémetls. También se encuentran bellos artículos tejidos en palma y plástico. 
+![artesanias](https://github.com/ItzelCP/Jar-mui-Hidalguense/blob/master/Imagenes%20de%20la%20investigacion%20de%20Metztitlan/artesanias.jpg)
 
 
 **ARTESANÍAS EN VARA DE SAUCE**
@@ -24,6 +28,8 @@ Este árbol llega a alcanzar una altura de 20 mts. Y un diámetro de hasta 1 met
 Propiedades: Antirreumático, Antiséptico y Sedante.
 Aplicaciones: La decocción de la raíz se emplea en Problemas Reumáticos y las ramas en la Elaboración de Artesanías Decorativas.
 Partes utilizadas: Cortezas y Las Ramas.
+
+![vara de sauce](https://github.com/ItzelCP/Jar-mui-Hidalguense/blob/master/Imagenes%20de%20la%20investigacion%20de%20Metztitlan/vara%20de%20sauce.jpg)
 
 **BIBLIOGRAFÍAS Y REFERENCIAS ELECTRÓNICAS:**
 Enciclopedia de los Municipios y Delegaciones de méxico. (s.f.). Obtenido de http://www.inafed.gob.mx/work/enciclopedia/EMM13hidalgo/municipios/13037a.html
