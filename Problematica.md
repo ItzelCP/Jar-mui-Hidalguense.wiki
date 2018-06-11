@@ -1,16 +1,16 @@
 # Problemática Jar'mui Hidalguense 
+Idea:
+Venta de artesanías mediante una aplicación que dará a conocer las artesanías de algunas regiones del estado de hidalgo como; Ixmiquilpan , Metztitlan, Mathepe en Cardonal y Tizapan en Zacualtipan, esta app contendrá la ilustración de la artesanía, el precio y una breve descripción del origen y el tiempo aproximado que el artesano dedica a su trabajo.
+Interés:
+Artesanías 
+Campo: 
+Regiones 
+Problemática:
+¿El Tiempo en que se tardan en hacer artesanías?
+Desarrollo:
+En la actualidad los artesanos son unos de los  mayores exponentes de nuestra cultura en México y forman parte importante de la identidad histórica, sin embargo ser artesano es una ocupación que  no cuenta con una estabilidad económica que les permita dar un patrimonio de calidad a sus familias, desafortunadamente en muchas partes del país, las personas no le dan el valor correspondiente al esfuerzo, trabajo y tiempo que un artesano dedica al realizar una artesanías; deteriorando todo este proceso pagando un precio bajo o en otras palabras “regateando”; otro factor que influye dentro del mismo es de índole comercial ya que los artesanos no cuentan con el conocimiento  y la oportunidad de emplear herramientas tecnológicas  para difundir y lanzar su producción al mercado nacional, y mucho menos al internacional.
 
-Una de nuestras principales problemáticas es el conocer la situación de cada uno de los artesanos,
-ya que en este caso nuestro perfil de usuario principal serán los artesanos y por ello es que vemos
-como principal problema , el que en algunas ocasiones el trabajo artesanal es muy mal pagado y más
-en estas regiones de bajos recursos por lo cual se quiere beneficiar a estas personas ya que el proceso
-elaboración muchas veces es algo complicado ya que su principal sustento es este tipo de comunidades
-son las artesanías.
 
-Investigamos varios casos en los que se promovía el mismo problema , pero por el momento y por el tiempo
-designado para el proyecto nos dimos a la tarea de solo elegir entre algunas de las regiones mas necesitadas,
-y mas cercanas al Estado de Hidalgo , entre ellas se encuentran Ixmiquilpan, Metztitlan , Tizapan Zacualtipan,
-Mapethe Cardonal.
 
 
 
