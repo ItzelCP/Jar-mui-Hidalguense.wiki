@@ -5,3 +5,5 @@ La creación de este proyecto se enfocara a las regiones de Ixmiquilpan, Mapethe
 El objeto principal de estudio a quien nos vamos a enfocar es a los artesanos ya que haremos una investigación a fondo a cada una de sus artesanías de las diferentes regiones ya mencionadas para poder apoyarlos con la venta de sus productos para que puedan valorar el trabajo y esfuerzo que ellos dedican.
 
 Desarrollo en proceso....
+
+Eemplo
