@@ -1,1 +1,0 @@
-## Estadísticas Generales del Estado de Hidalgo
