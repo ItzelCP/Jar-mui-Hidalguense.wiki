@@ -26,6 +26,8 @@
     ¿Cuántas piezas llegan a vender a la semana? 250 piezas 
     ¿Cuál es el precio aproximado de su producto? Depende de la pieza desde 100 hasta 500 pesos mexicanos 
 -------------------------------------------------------------------------------------------------------------------------
+# Datos Personales
+
      Nombre: Sergio Pedraza
      Edad: 44 años
      Género: Masculino
@@ -48,6 +50,8 @@
      ¿Cuántas piezas llegan a vender a la semana? 170 piezas 
      ¿Cuál es el precio aproximado de su producto? 100 a 450 pesos 
 -----------------------------------------------------------------------------------------------------------------------
+# Datos Personales      
+
       Nombre: Celerino catalán
       Edad: 43 años
       Género: Masculino
@@ -71,6 +75,8 @@
       ¿Cuántas piezas llegan a vender a la semana? 250
       ¿Cuál es el precio aproximado de su producto? 150-560 pesos 
 ------------------------------------------------------------------------------------------------------------------------
+# Datos Personales       
+
        Nombre: Mario Gerardo Jahuey
        Edad: 42 años
        Género: Masculino
