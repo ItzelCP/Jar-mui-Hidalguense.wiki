@@ -27,3 +27,30 @@
       ¿Cuánto tiempo se demora en realizar su producto? 4 horas c/u.
       ¿Cuántas piezas llegan a vender a la semana? 5 sombreros.
       ¿Cuál es el precio aproximado de su producto? De 12 a 24 pesos.
+--------------------------------------------------------------------------------------------------------------------------
+**Datos personales:**
+
+       Nombre: FRANCISCA GARCIA.
+       Edad: 47 años.
+       Género: Femenino.	
+       Contacto: 771-216-5589.
+       Región: Sierra Baja.
+       Municipio: Metztitlan.
+       E-mail: fiestaartesanal@gmail.com
+       Nombre de su negocio: Fiesta Artesanal.
+       Domicilio Personal: AVE PRINCIPAL S/N , SANTA MONICA , SANTA MONICA AUTEMPA , HGO , C.P. 43350
+       Domicilio comercial: 
+
+**Antecedentes Laborales:**
+
+       ¿Cuántos años lleva trabajando en la elaboración de artesanías? 39 Años.
+       ¿Cómo nace su inquietud por dedicarse a este trabajo? Mi mama la señora Dorotea Martínez tejía canastas para 
+       mantenernos a mí y mis 4 hermanos, yo en esa época tenía 8 años y veía el cansancio de mi mama al realizar esta 
+       artesanía, es ahí cuando yo comencé a ayudarle y poco a poco le tome pasión a mi trabajo.
+       ¿A qué rama de la artesanía se dedica? Fibras vegetales.
+       Principal producto que elabora: Canastas.
+       ¿Qué materia prima ocupa en la elaboración de su artesanía?  Vara de Sauce.
+       ¿Cuánto tiempo se demora en realizar su producto? 5 horas c/u.
+       ¿Cuántas piezas llegan a vender a la semana? 4 canastas.
+       ¿Cuál es el precio aproximado de su producto? De 30 a 50 pesos.
+
