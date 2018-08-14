@@ -5,8 +5,6 @@ PREGUNTA 1
 Como primera pregunta queremos saber si las personas tienen gusto por las artesanías y como resultado tenemos que de los 92 encuestados a 78 personas tienen gusto por ellas, eso es un excelente resultado para la elaboración de esta aplicación. 
 Sin cambio el resto de las personas que contestaron con un “NO” y “TALVEZ” no le tomamos la mayor importancia ya que no es un número elevado de personas. 
 
-![](https://github.com/ItzelCP/Jar-mui-Hidalguense/blob/master/Imagenes%20de%20la%20investigacion%20de%20Metztitlan/Localizacion.jpg?raw=true)
-
 PREGUNTA 2 
 En esta segunda pregunta nuestro principal propósito era el saber si la cultura en general era importante para los 92 encuestados y el resultado fue a nuestro favor ya que a todos se les es muy interesante la cultura.
 
