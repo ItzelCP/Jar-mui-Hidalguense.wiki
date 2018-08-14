@@ -54,8 +54,8 @@
        ¿Cuántas piezas llegan a vender a la semana? 4 canastas.
        ¿Cuál es el precio aproximado de su producto? De 30 a 50 pesos.
 --------------------------------------------------------------------------------------------------------------------------
-
 ** Datos personales:**
+
       Nombre: DANIEL ALBUSAC.
       Edad: 56 años.
       Género:Masculino.	
