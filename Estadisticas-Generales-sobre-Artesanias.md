@@ -30,7 +30,9 @@ En el país, 12 millones de personas se dedican a este tipo de labor, de acuerdo
 Hidalgo lidera la lista de mercancías artesanales elaboradas en el país, con 24 productos originarios de la entidad, seguido de Oaxaca con 17 y Michoacán con 11, de acuerdo con el Sistema de Información Cultural (SIC).
 Este sector aporta 2.8 por ciento del PIB nacional, que representa alrededor de 450 mil millones de pesos; sin embargo, un millón 300 mil trabajadores, lo que equivale a 10.83 por ciento, los artesanos son considerados como población su ocupada, es decir, necesitan más de un trabajo, debido a que la actividad artesanal no les alcanza para cubrir sus necesidades básicas.
 
-**Nota: **
+
+**Nota:**
+
 
 Para atender a las demandas del sector artesanal en México, existen dependencias como SEDESOL, SEDECO, FORNAT, entre otras, las cuales ofrecen apoyo al sector artesanal para colocar sus productos, o bien aconsejarlos sobre como dirigirse para promover sus productos. También se realizan seminarios, foros, encuentros, congresos, ferias por medio de la comisión de artesanías, con el objetivo promover la venta de productos artesanales mexicanos
 
