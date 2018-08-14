@@ -1,0 +1,29 @@
+                               Cuestionarios contestados por Artesanos de **METZTITLÁN**
+**Datos personales:**
+
+       Nombre: Fructuoso Calva.
+       Edad: 52 años.
+       Género: Masculino
+       Contacto: 771-126-8859
+       Región: Sierra Baja
+       Municipio: Metztitlan
+       E-mail: tocho70@gmail.com
+       Nombre de su negocio: TOCHO
+       Domicilio personal: 
+       Domicilio comercial: Tlazoquitipa, a 10 minutos de la cabecera Municipal de Metztitlán en el estado de Hidalgo, 
+       México.
+
+**Antecedentes Laborales:**
+
+      ¿Cuántos años lleva trabajando en la elaboración de artesanías? 40 Años.
+      ¿Cómo nace su inquietud por dedicarse a este trabajo? Herede el gusto por mi abuelo Don Manuel Montoya Acosta quien 
+      me enseño  el arte y tradición del tejido de la vara de Sauce, a mis 12 años de edad me llevaba a las ferias a 
+      vender una gran variedad de  artesanías. Recuerdo  muy bien que un día me dijo “te enseñare a elaborar estos 
+      productos por que el día de mañana seguirás esta tradición” y ahora me da mucho gusto que las personas se detengan a 
+      ver a detalle mis artesanías y que las compren como un lindo recuerdo cuando visitan mi región.
+      ¿A qué rama de la artesanía se dedica? Fibras vegetales.
+      Principal producto que elabora: Sombreros.
+      ¿Qué materia prima ocupa en la elaboración de su artesanía?  Vara de Sauce.
+      ¿Cuánto tiempo se demora en realizar su producto? 4 horas c/u.
+      ¿Cuántas piezas llegan a vender a la semana? 5 sombreros.
+      ¿Cuál es el precio aproximado de su producto? De 12 a 24 pesos.
