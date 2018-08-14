@@ -53,4 +53,30 @@
        ¿Cuánto tiempo se demora en realizar su producto? 5 horas c/u.
        ¿Cuántas piezas llegan a vender a la semana? 4 canastas.
        ¿Cuál es el precio aproximado de su producto? De 30 a 50 pesos.
+--------------------------------------------------------------------------------------------------------------------------
+** Datos personales:**
+      Nombre: DANIEL ALBUSAC.
+      Edad: 56 años.
+      Género:Masculino.	
+      Contacto: 771-116-4456.
+      Región: Sierra Baja.
+      Municipio: Metztitlan.
+      E-mail: casaartesanal@gmail.com
+      Nombre de su negocio: Casa Artesanal
+
+**Domicilio Personal:** 
+      Domicilio comercial: CLL MIGUEL HIDALGO 19, METZTITLAN CENTRO, METZTITLAN, HGO, C.P. 43350
+      Antecedentes Laborales:
+      ¿Cuántos años lleva trabajando en la elaboración de artesanías? 46 Años.
+      ¿Cómo nace su inquietud por dedicarse a este trabajo? Desde niño nació mi pasión por hacer cantaros y otras 
+      artesanías hechas con barro, yo veía como mi abuela preparaba la mezcla que ponía en la rueda de alfarero y me 
+      emocionaba cuando esta comenzaba a rodar, es así que desde los 10 años comencé a moldear artesanías hechas con 
+      barro.
+      ¿A qué rama de la artesanía se dedica? Alfarería.
+      Principal producto que elabora: Cantaros
+      ¿Qué materia prima ocupa en la elaboración de su artesanía?  Barro.
+      ¿Cuánto tiempo se demora en realizar su producto? 4 horas c/u.
+      ¿Cuántas piezas llegan a vender a la semana? 3 Cantaros.
+      ¿Cuál es el precio aproximado de su producto? De 50 a 120 pesos.
+
 
