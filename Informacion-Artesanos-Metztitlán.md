@@ -83,6 +83,33 @@
       ¿Cuánto tiempo se demora en realizar su producto? 4 horas c/u.
       ¿Cuántas piezas llegan a vender a la semana? 3 Cantaros.
       ¿Cuál es el precio aproximado de su producto? De 50 a 120 pesos.
+--------------------------------------------------------------------------------------------------------------------------
+
+**Datos personales:**
+
+       Nombre: MAGDALENA APARICIO.
+       Edad: 41 años.
+       Género: Femenino.
+       Contacto: 774-743-1732
+       Región: Sierra Baja.
+       Municipio: Metztitlan.	
+       E-mail: mitierra01@gmail.com
+       Nombre de su negocio: Mi Tierra.
+       Domicilio Personal:
+       Domicilio comercial: METZTITLAN PACHICA KM 2, AZOLZINTLA, METZTITLAN, HGO, C.P. 43350.
+
+**Antecedentes Laborales:**
+
+      ¿Cuántos años lleva trabajando en la elaboración de artesanías? 32 Años.
+      ¿Cómo nace su inquietud por dedicarse a este trabajo? Toda mi familia se dedicaba a hacer y pintar cerámica, como a 
+      los 9 años empecé a ayudarlos y fue mi mama quien me dijo que tenía la habilidad y creatividad para dedicarme a la 
+      elaboración de artesanías hechas de cerámica.
+      ¿A qué rama de la artesanía se dedica? Cerámica.
+      Principal producto que elabora: Alhajeros.
+      ¿Qué materia prima ocupa en la elaboración de su artesanía?  Arcilla
+      ¿Cuánto tiempo se demora en realizar su producto?  3 horas c/u.
+      ¿Cuántas piezas llegan a vender a la semana? 5 Alhajeros.
+      ¿Cuál es el precio aproximado de su producto? De  a 24 pesos.
 
 
                   
