@@ -12,4 +12,4 @@
     convencer al cliente de llevarse ese producto.
 
 # Misión
-    Nuestra misión es dar a conocer los productos de las personas que confíen en este proyecto 
+    Nuestra misión es dar a conocer los productos de los Artesanos 
