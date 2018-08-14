@@ -54,6 +54,7 @@
        ¿Cuántas piezas llegan a vender a la semana? 4 canastas.
        ¿Cuál es el precio aproximado de su producto? De 30 a 50 pesos.
 --------------------------------------------------------------------------------------------------------------------------
+
 ** Datos personales:**
       Nombre: DANIEL ALBUSAC.
       Edad: 56 años.
@@ -65,6 +66,7 @@
       Nombre de su negocio: Casa Artesanal
 
 **Domicilio Personal:** 
+
       Domicilio comercial: CLL MIGUEL HIDALGO 19, METZTITLAN CENTRO, METZTITLAN, HGO, C.P. 43350
       Antecedentes Laborales:
       ¿Cuántos años lleva trabajando en la elaboración de artesanías? 46 Años.
