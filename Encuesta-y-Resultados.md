@@ -7,7 +7,7 @@ Como primera pregunta queremos saber si las personas tienen gusto por las artesa
 Sin cambio el resto de las personas que contestaron con un “NO” y “TALVEZ” no le tomamos la mayor importancia ya que no es un número elevado de personas. 
 
 
-https://github.com/ItzelCP/Jar-mui-Hidalguense/blob/master/Imagenes_Encuesta/1.jpg
+![](https://github.com/ItzelCP/Jar-mui-Hidalguense/blob/master/Imagenes_Encuesta/1.jpg)
 
 
 
