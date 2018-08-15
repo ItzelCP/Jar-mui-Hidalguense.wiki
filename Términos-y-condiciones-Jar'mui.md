@@ -17,6 +17,7 @@ El usuario conoce y acepta que el portal no otorga ninguna garantía ni asume la
 
 **IV.	Derechos de Propiedad. **
 
+
 Jar’mui es dueño único y exclusivo, de todos los derechos, título e intereses de la Aplicación Web, de todo el contenido (incluyendo, por ejemplo, códigos, datos y materiales del mismo, el aspecto y el ambiente, el diseño y la organización de la aplicación web y la compilación de los contenidos, códigos, datos y los materiales en la Aplicación Web, incluyendo pero no limitado a, cualesquiera derechos de autor, derechos de marca, derechos de patente, derechos de base de datos, derechos morales y otras propiedades intelectuales y derechos patrimoniales del mismo. Su uso de la Aplicación Web no le otorga propiedad de ninguno de los contenidos, códigos, datos o materiales a los que pueda acceder en o a través de la aplicación web.
 Los usuarios que se postulen como artesanos tendrán los derechos sobre el contenido que suban por ejemplo, fotos, videos, texto, etc. También el usuario y/o artesano tendrá el derecho de dar de baja su cuenta o cualquier contenido que haya subido con anterioridad.
 La plataforma no se hace responsable de problemas que se ocasionen dentro de la misma ya que la aplicación solo tiene la función de ser un intermediario para que usted dé a conocer sus productos, si es necesario y preciso la aplicación tiene derecho a dar de baja cualquier cuenta o contenido que no esté cumpliendo con lo permitido.
