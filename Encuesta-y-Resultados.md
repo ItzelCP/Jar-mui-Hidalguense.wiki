@@ -10,6 +10,8 @@ Sin cambio el resto de las personas que contestaron con un “NO” y “TALVEZ�
 https://github.com/ItzelCP/Jar-mui-Hidalguense/blob/master/Imagenes_Encuesta/1.jpg
 
 
+https://github.com/ItzelCP/Jar-mui-Hidalguense/blob/master/Imagenes_Encuesta/2.png?raw=true
+
 
 PREGUNTA 2 
 En esta segunda pregunta nuestro principal propósito era el saber si la cultura en general era importante para los 92 encuestados y el resultado fue a nuestro favor ya que a todos se les es muy interesante la cultura.
