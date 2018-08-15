@@ -52,6 +52,7 @@
 **IXMIQUILPAN:**
 
 
+
 **Nombres de artesanos**
 
 **REGIÓN DE METZTITLAN:**
@@ -81,3 +82,5 @@
      23.	SUSANA AMAT MENA
      24.	VICTORIA TAPIA PELAÉZ
      25.	ZARITA CHANCOS MENDOZA
+
+![](https://github.com/ItzelCP/Jar-mui-Hidalguense/blob/master/Atesanias_municipios/Metztitlan.png)
