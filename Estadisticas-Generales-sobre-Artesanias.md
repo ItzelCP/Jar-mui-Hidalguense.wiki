@@ -10,6 +10,8 @@ Por su parte, el gobierno en su conjunto, contribuye con el 14% del gasto total 
 
 https://github.com/ItzelCP/Jar-mui-Hidalguense/blob/master/Estadisticas-artesanias/1.png
 
+Fuente: Principales resultados de la Cuenta Satélite de la Cultura de México INEGI. Disponible en www.inegi.org.mx. Fecha de consulta: 15 de junio  de 2018.
+
 **Nota:** 
 
 El Instituto Nacional de Estadística y Geografía (INEGI), presenta los resultados de la Cuenta Satélite de la Cultura de México (CSCM), en el marco del Cambio de Año Base 2013 y en coincidencia con el artículo 6 de los lineamientos para el ciclo de actualización de la información económica.
