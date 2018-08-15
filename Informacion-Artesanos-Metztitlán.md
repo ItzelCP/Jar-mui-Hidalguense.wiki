@@ -60,7 +60,7 @@
        ¿Cuántas piezas llegan a vender a la semana? 4 canastas.
        ¿Cuál es el precio aproximado de su producto? De 30 a 50 pesos.
 
-https://github.com/ItzelCP/Jar-mui-Hidalguense/blob/master/Fotosartesanos-Metztitlan/Francisca.jpg
+![](https://github.com/ItzelCP/Jar-mui-Hidalguense/blob/master/Fotosartesanos-Metztitlan/Francisca.jpg)
 
 --------------------------------------------------------------------------------------------------------------------------
 ** Datos personales:**
