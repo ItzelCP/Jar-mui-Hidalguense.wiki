@@ -51,6 +51,8 @@
 
 **IXMIQUILPAN:**
 
+![](https://github.com/ItzelCP/Jar-mui-Hidalguense/blob/master/Atesanias_municipios/Ixmiquilpan.png)
+
 
 
 **Nombres de artesanos**
