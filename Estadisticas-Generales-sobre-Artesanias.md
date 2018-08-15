@@ -8,7 +8,7 @@ En este mismo año, la CSCM reporta que se generaron 339 349 puestos de trabajo 
  En cuanto al gasto que realizan los hogares en bienes y servicios culturales, el monto destinado a la adquisición de artesanías asciende a 157,654 millones de pesos, esto es, 44 de cada 100 pesos del gasto total de los hogares en cultura. Este gasto es 13 veces mayor al que realizan los visitantes extranjeros por el mismo concepto. Cabe destacar que el gasto que realiza el gobierno por este mismo concepto es 2.3 veces el realizado por los visitantes extranjeros. 
 Por su parte, el gobierno en su conjunto, contribuye con el 14% del gasto total por concepto de adquisición en artesanías.
 
-https://github.com/ItzelCP/Jar-mui-Hidalguense/blob/master/Estadisticas-artesanias/1.png
+![]( https://github.com/ItzelCP/Jar-mui-Hidalguense/blob/master/Estadisticas-artesanias/1.png)
 
 Fuente: Principales resultados de la Cuenta Satélite de la Cultura de México INEGI. Disponible en www.inegi.org.mx. Fecha de consulta: 15 de junio  de 2018.
 
