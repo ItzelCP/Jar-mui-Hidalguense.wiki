@@ -10,7 +10,6 @@ Sin cambio el resto de las personas que contestaron con un “NO” y “TALVEZ�
 https://github.com/ItzelCP/Jar-mui-Hidalguense/blob/master/Imagenes_Encuesta/1.jpg
 
 
-https://github.com/ItzelCP/Jar-mui-Hidalguense/blob/master/Imagenes_Encuesta/2.png?raw=true
 
 
 PREGUNTA 2 
