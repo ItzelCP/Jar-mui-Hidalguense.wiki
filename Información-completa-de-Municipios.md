@@ -32,19 +32,19 @@
 
 **RAMAS O CATEGORÍAS QUE EXISTE EN LA ARTESANÍA.**
 
-1.	Alfarería y Cerámica.
-2.	Textiles.
-3.	Madera.
-4.	Cerería.
-5.	Metalistería.
-6.	Orfebrería
-7.	Joyería.
-8.	Fibras vegetales.
-9.	Cartonería y papel.
-10.	Talabartería y peletería.
-11.	Maque y Laca
-12.	Lapidaria y cantería.
-13.	Hueso y Cuerno.
-14.	Concha y Caracol
-15.	Vidrio.
-16.	Plumaria.
+      1.	Alfarería y Cerámica.
+      2.	Textiles.
+      3.	Madera.
+      4.	Cerería.
+      5.	Metalistería.
+      6.	Orfebrería
+      7.	Joyería.
+      8.	Fibras vegetales.
+      9.	Cartonería y papel.
+     10.	Talabartería y peletería.
+     11.	Maque y Laca
+     12.	Lapidaria y cantería.
+     13.	Hueso y Cuerno.
+     14.	Concha y Caracol
+     15.	Vidrio.
+     16.	Plumaria.
