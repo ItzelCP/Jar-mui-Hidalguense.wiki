@@ -30,6 +30,9 @@
       ¿Cuánto tiempo se demora en realizar su producto? 4 horas c/u.
       ¿Cuántas piezas llegan a vender a la semana? 5 sombreros.
       ¿Cuál es el precio aproximado de su producto? De 12 a 24 pesos.
+
+![](https://github.com/ItzelCP/Jar-mui-Hidalguense/blob/master/Fotosartesanos-Metztitlan/Fructuoso.jpg)
+
 --------------------------------------------------------------------------------------------------------------------------
 **Datos personales:**
 
@@ -56,6 +59,9 @@
        ¿Cuánto tiempo se demora en realizar su producto? 5 horas c/u.
        ¿Cuántas piezas llegan a vender a la semana? 4 canastas.
        ¿Cuál es el precio aproximado de su producto? De 30 a 50 pesos.
+
+https://github.com/ItzelCP/Jar-mui-Hidalguense/blob/master/Fotosartesanos-Metztitlan/Francisca.jpg
+
 --------------------------------------------------------------------------------------------------------------------------
 ** Datos personales:**
 
@@ -83,6 +89,9 @@
       ¿Cuánto tiempo se demora en realizar su producto? 4 horas c/u.
       ¿Cuántas piezas llegan a vender a la semana? 3 Cantaros.
       ¿Cuál es el precio aproximado de su producto? De 50 a 120 pesos.
+
+![](https://github.com/ItzelCP/Jar-mui-Hidalguense/blob/master/Fotosartesanos-Metztitlan/Danielv.jpg)
+
 --------------------------------------------------------------------------------------------------------------------------
 
 **Datos personales:**
@@ -111,5 +120,6 @@
       ¿Cuántas piezas llegan a vender a la semana? 5 Alhajeros.
       ¿Cuál es el precio aproximado de su producto? De  a 24 pesos.
 
+![](https://github.com/ItzelCP/Jar-mui-Hidalguense/blob/master/Fotosartesanos-Metztitlan/Magdalena.JPG)
 
                   
