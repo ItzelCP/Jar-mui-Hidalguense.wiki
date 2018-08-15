@@ -55,7 +55,11 @@ Por otro lado, de acuerdo con la categorización por regiones elaborada por el I
 
 Fuente: Distribución geográfica de la población potencial ENIGH 2008. INEGI. Disponible en https://www.gob.mx/cms/uploads/attachment/file/107967/Diagnostico_FONART.pdf. Fecha de consulta: 15 de junio  de 2018
 
+![](https://github.com/ItzelCP/Jar-mui-Hidalguense/blob/master/Estadisticas-artesanias/5.png)
+
 Fuente: Encuesta Nacional de Ocupación y Empleo, resultados del tercer trimestre de 2011. INEGI. Disponible en: www.inegi.org.mx fecha de consulta: 12 de junio de 2018
+
+![](https://github.com/ItzelCP/Jar-mui-Hidalguense/blob/master/Estadisticas-artesanias/6.png)
 
 Fuente: Encuesta Nacional de Ocupación y Empleo. Resultados del tercer trimestre de 2011. Disponible en: www.inegi.org.mx. Fecha de consulta: 15 de junio  de 2018
 
