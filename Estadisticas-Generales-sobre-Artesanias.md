@@ -50,6 +50,9 @@ Para atender a las demandas del sector artesanal en México, existen dependencia
 
 Por otro lado, de acuerdo con la categorización por regiones elaborada por el INEGI, el mayor porcentaje de población potencial (40.3%) habita en la región 2, comprendida por los estados de Campeche, Hidalgo, Puebla, San Luis Potosí, Tabasco y Veracruz, seguida por la región 1 que comprende los estados de Chiapas, Guerrero y Oaxaca, con 22%.
 
+![](https://github.com/ItzelCP/Jar-mui-Hidalguense/blob/master/Estadisticas-artesanias/4.png)
+
+
 Fuente: Distribución geográfica de la población potencial ENIGH 2008. INEGI. Disponible en https://www.gob.mx/cms/uploads/attachment/file/107967/Diagnostico_FONART.pdf. Fecha de consulta: 15 de junio  de 2018
 
 Fuente: Encuesta Nacional de Ocupación y Empleo, resultados del tercer trimestre de 2011. INEGI. Disponible en: www.inegi.org.mx fecha de consulta: 12 de junio de 2018
