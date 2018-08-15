@@ -14,9 +14,7 @@ El usuario deberá respetar en todo momento los términos y condiciones establec
 
 El usuario conoce y acepta que el portal no otorga ninguna garantía ni asume la responsabilidad de posibles daños y perjuicios causados por el uso y utilización sobre los datos, contenidos, información y servicios que se incorporan y ofrecen desde la aplicación web.
 
-
-**IV.	Derechos de Propiedad. **
-
+**IV. Derechos de Propiedad.**
 
 Jar’mui es dueño único y exclusivo, de todos los derechos, título e intereses de la Aplicación Web, de todo el contenido (incluyendo, por ejemplo, códigos, datos y materiales del mismo, el aspecto y el ambiente, el diseño y la organización de la aplicación web y la compilación de los contenidos, códigos, datos y los materiales en la Aplicación Web, incluyendo pero no limitado a, cualesquiera derechos de autor, derechos de marca, derechos de patente, derechos de base de datos, derechos morales y otras propiedades intelectuales y derechos patrimoniales del mismo. Su uso de la Aplicación Web no le otorga propiedad de ninguno de los contenidos, códigos, datos o materiales a los que pueda acceder en o a través de la aplicación web.
 Los usuarios que se postulen como artesanos tendrán los derechos sobre el contenido que suban por ejemplo, fotos, videos, texto, etc. También el usuario y/o artesano tendrá el derecho de dar de baja su cuenta o cualquier contenido que haya subido con anterioridad.
