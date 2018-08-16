@@ -7,14 +7,21 @@
 5.  Problemática
 6.  Perfil de Usuario
 7.  Marco Teórico
+
+      7.1 Investigación Ixmiquilpan
+
+      7.2 Investigación Metztitlan
+
+      7.3 Investigación Tizapan
+
+      7.4 Investigación Mapethe en Cardonal
+
+      7.5 Información Artesanos Ixmiquilpan
+
+      7.6 Información Artesanos Metztitlán
+
 8.  Objetivo, Misión y Visión
-9.  Investigación Ixmiquilpan
-10. Investigación Metztitlan
-11. Investigación Tizapan 
-12. Investigación Mapethe en Cardonal
-13. Información Artesanos Ixmiquilpan
-14. Información Artesanos Metztitlán
-15. Estadísticas Generales sobre Artesanías
-16. Encuesta y Resultados
-17. Bitacora
-18. Términos y Condiciones
+9.  Estadísticas Generales sobre Artesanías
+10. Encuesta y Resultados
+11. Bitácora
+12. Términos y Condiciones
